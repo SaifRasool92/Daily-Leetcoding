@@ -99,3 +99,19 @@ Contributions to Daily_Leetcoding are welcome! If you have a solution to a LeetC
   <img src="https://leetcode-badge-showcase.vercel.app/api?username=Saif_Rasool&theme=dark&animated=true" alt="LeetCode Badges" height=250px/>
   </a>
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/SaifRasool92/Daily-Leetcoding/tree/main/0088-merge-sorted-array/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/SaifRasool92/Daily-Leetcoding/tree/main/0088-merge-sorted-array/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/SaifRasool92/Daily-Leetcoding/tree/main/0088-merge-sorted-array/) | Easy |
+<!---LeetCode Topics End-->
