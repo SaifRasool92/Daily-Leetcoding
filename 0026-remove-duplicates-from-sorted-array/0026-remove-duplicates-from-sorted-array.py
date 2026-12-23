@@ -7,6 +7,11 @@ class Solution:
                 k+=1
         return k
 
+# How does it work?
+# - i: Searches for the next unique element.
+# - k: Tracks where the next unique element should be placed.
+# - nums[k-1]: Represents the last unique element we have stored.
+
 """Naive approach"""
 # class Solution:
 #     def removeDuplicates(self, nums: list[int]) -> int:
