@@ -107,6 +107,7 @@ Contributions to Daily_Leetcoding are welcome! If you have a solution to a LeetC
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SaifRasool92/Daily-Leetcoding/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0088-merge-sorted-array](https://github.com/SaifRasool92/Daily-Leetcoding/tree/main/0088-merge-sorted-array/) | Easy |
+| [0500-keyboard-row](https://github.com/SaifRasool92/Daily-Leetcoding/tree/main/0500-keyboard-row/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -116,4 +117,12 @@ Contributions to Daily_Leetcoding are welcome! If you have a solution to a LeetC
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/SaifRasool92/Daily-Leetcoding/tree/main/0088-merge-sorted-array/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0500-keyboard-row](https://github.com/SaifRasool92/Daily-Leetcoding/tree/main/0500-keyboard-row/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0500-keyboard-row](https://github.com/SaifRasool92/Daily-Leetcoding/tree/main/0500-keyboard-row/) | Easy |
 <!---LeetCode Topics End-->
